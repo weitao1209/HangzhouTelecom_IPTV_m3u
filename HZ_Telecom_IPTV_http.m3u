@@ -63,8 +63,8 @@ http://192.168.50.150:8686/rtsp/115.233.41.137/PLTV/88888913/224/3221229156/5257
 http://192.168.50.150:8686/rtsp/115.233.41.137/PLTV/88888913/224/3221229142/52579609.smil
 #EXTINF:-1 tvg-chno="032" tvg-id="杭州青少体育" tvg-name="杭州青少体育" tvg-logo="https://myepg.org/Logo/杭州青少.png" group-title="地方",杭州5青少
 http://192.168.50.150:8686/rtsp/115.233.41.137/PLTV/88888913/224/3221229217/57567111.smil
-#EXTINF:-1 tvg-chno="033" tvg-id="杭州导视" tvg-name="杭州导视" tvg-logo="https://myepg.org/Logo/杭州导视.png" group-title="地方",杭州导视
-http://192.168.50.150:8686/rtsp/115.233.41.137/PLTV/88888913/224/3221229263/52579543.smil
+#EXTINF:-1 tvg-chno="033" tvg-id="江苏国际" tvg-name="江苏国际" tvg-logo="https://myepg.org/Logo/江苏国际.png" group-title="地方",江苏国际
+http://192.168.50.150:8686/rtsp/115.233.41.137/PLTV/88888913/224/3221229494/150343750.smil
 #EXTINF:-1 tvg-chno="034" tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://myepg.org/Logo/北京卫视4K.png" group-title="4K超高清",北京卫视4K
 http://192.168.50.150:8686/rtsp/115.233.41.137/PLTV/88888913/224/3221229453/128124469.smil
 #EXTINF:-1 tvg-chno="035" tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://myepg.org/Logo/广东卫视4K.png" group-title="4K超高清",广东卫视4K
