@@ -165,36 +165,18 @@ http://192.168.50.150:8686/rtsp/115.233.41.137/PLTV/88888913/224/3221229128/1000
 http://192.168.50.150:8686/rtsp/115.233.41.137/PLTV/88888913/224/3221229420/110036417.smil
 #EXTINF:-1 tvg-chno="083" tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-logo="https://myepg.org/Logo/金鹰卡通.png" group-title="所有频道",金鹰卡通
 http://192.168.50.150:8686/rtsp/115.233.41.137/PLTV/88888913/224/3221229202/59229692.smil
-#EXTINF:-1 tvg-chno="084" tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://myepg.org/Logo/CGTN.png" group-title="所有频道",CGTN
-http://192.168.50.150:8686/rtsp/115.233.41.137/PLTV/88888913/224/3221228108/10000100000000060000000002707382_0.smil
 #EXTINF:-1 tvg-chno="085" tvg-id="BesTV-1" tvg-name="BesTV-1" tvg-logo="https://myepg.org/Logo/BesTV.png" group-title="所有频道",BesTV-1
 http://192.168.50.150:8686/rtp/233.50.200.182:5140?fcc=115.233.41.137:8027
 #EXTINF:-1 tvg-chno="086" tvg-id="BesTV-2" tvg-name="BesTV-2" tvg-logo="https://myepg.org/Logo/BesTV.png" group-title="所有频道",BesTV-2
 http://192.168.50.150:8686/rtp/233.50.200.183:5140?fcc=115.233.41.137:8027
 #EXTINF:-1 tvg-chno="087" tvg-id="BesTV-3" tvg-name="BesTV-3" tvg-logo="https://myepg.org/Logo/BesTV.png" group-title="所有频道",BesTV-3
 http://192.168.50.150:8686/rtp/233.50.200.185:5140?fcc=115.233.41.137:8027
-#EXTINF:-1 tvg-chno="088" tvg-id="都市剧场" tvg-name="都市剧场" tvg-logo="https://myepg.org/Logo/都市剧场.png" group-title="所有频道",都市剧场
-http://192.168.50.150:8686/rtsp/115.233.41.137/PLTV/88888913/224/3221229244/72486950.smil
-#EXTINF:-1 tvg-chno="089" tvg-id="法制天地" tvg-name="法制天地" tvg-logo="https://myepg.org/Logo/法制天地.png" group-title="所有频道",法制天地
-http://192.168.50.150:8686/rtsp/115.233.41.137/PLTV/88888913/224/3221229323/72486984.smil
-#EXTINF:-1 tvg-chno="090" tvg-id="动漫秀场" tvg-name="动漫秀场" tvg-logo="https://myepg.org/Logo/动漫秀场.png" group-title="所有频道",动漫秀场
-http://192.168.50.150:8686/rtsp/115.233.41.137/PLTV/88888913/224/3221229236/72486907.smil
-#EXTINF:-1 tvg-chno="091" tvg-id="新动漫" tvg-name="新动漫" tvg-logo="https://myepg.org/Logo/新动漫.png" group-title="所有频道",新动漫
-http://192.168.50.150:8686/rtp/233.50.201.221:5140?fcc=115.233.41.137:8027
-#EXTINF:-1 tvg-chno="092" tvg-id="乐游" tvg-name="乐游" tvg-logo="https://myepg.org/Logo/乐游.png" group-title="所有频道",乐游
-http://192.168.50.150:8686/rtsp/115.233.41.137/PLTV/88888913/224/3221229285/72486834.smil
-#EXTINF:-1 tvg-chno="093" tvg-id="金色学堂" tvg-name="金色学堂" tvg-logo="https://myepg.org/Logo/金色学堂.png" group-title="所有频道",金色学堂
-http://192.168.50.150:8686/rtsp/115.233.41.137/PLTV/88888913/224/3221229315/72486946.smil
-#EXTINF:-1 tvg-chno="094" tvg-id="生活时尚" tvg-name="生活时尚" tvg-logo="https://myepg.org/Logo/生活时尚.png" group-title="所有频道",生活时尚
-http://192.168.50.150:8686/rtsp/115.233.41.137/PLTV/88888913/224/3221229277/72486909.smil
-#EXTINF:-1 tvg-chno="095" tvg-id="环球旅游" tvg-name="环球旅游" tvg-logo="https://myepg.org/Logo/环球旅游.png" group-title="所有频道",环球旅游
-http://192.168.50.150:8686/rtp/233.50.202.31:5140?fcc=115.233.41.137:8027
-#EXTINF:-1 tvg-chno="096" tvg-id="第一财经" tvg-name="第一财经" tvg-logo="https://myepg.org/Logo/第一财经.png" group-title="所有频道",第一财经
+#EXTINF:-1 tvg-chno="094" tvg-id="第一财经" tvg-name="第一财经" tvg-logo="https://myepg.org/Logo/第一财经.png" group-title="所有频道",第一财经
 http://192.168.50.150:8686/rtp/233.50.200.125:5140?fcc=115.233.41.137:8027
-#EXTINF:-1 tvg-chno="097" tvg-id="快乐垂钓" tvg-name="快乐垂钓" tvg-logo="https://myepg.org/Logo/快乐垂钓.png" group-title="所有频道",快乐垂钓
+#EXTINF:-1 tvg-chno="095" tvg-id="快乐垂钓" tvg-name="快乐垂钓" tvg-logo="https://myepg.org/Logo/快乐垂钓.png" group-title="所有频道",快乐垂钓
 http://192.168.50.150:8686/rtsp/115.233.41.137/PLTV/88888913/224/3221229491/148775761.smil
-#EXTINF:-1 tvg-chno="098" tvg-id="足球频道" tvg-name="足球频道" tvg-logo="https://myepg.org/Logo/足球频道.png" group-title="所有频道",足球频道
+#EXTINF:-1 tvg-chno="096" tvg-id="足球频道" tvg-name="足球频道" tvg-logo="https://myepg.org/Logo/足球频道.png" group-title="所有频道",足球频道
 http://192.168.50.150:8686/rtsp/115.233.41.137/PLTV/88888913/224/3221229500/152252632.smil
-#EXTINF:-1 tvg-chno="099" tvg-id="导视" tvg-name="导视" tvg-logo="https://myepg.org/Logo/导视.png" group-title="所有频道",导视
+#EXTINF:-1 tvg-chno="097" tvg-id="导视" tvg-name="导视" tvg-logo="https://myepg.org/Logo/导视.png" group-title="所有频道",导视
 http://192.168.50.150:8686/rtsp/115.233.41.137/PLTV/88888913/224/3221228038/10000100000000060000000001122729_0.smil
 
