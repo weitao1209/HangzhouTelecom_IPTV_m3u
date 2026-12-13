@@ -35,8 +35,6 @@ http://192.168.50.150:8686/rtsp/115.233.41.137/PLTV/88888913/224/3221229307/7052
 http://192.168.50.150:8686/rtsp/115.233.41.137/PLTV/88888913/224/3221229176/54864243.smil
 #EXTINF:-1 tvg-chno="018" tvg-id="CCTV5+" tvg-name="CCTV5+" tvg-logo="https://myepg.org/Logo/CCTV5+.png" group-title="所有频道",CCTV5+体育赛事
 http://192.168.50.150:8686/rtsp/115.233.41.137/PLTV/88888913/224/3221229201/52583204.smil
-#EXTINF:-1 tvg-chno="019" tvg-id="环球奇观" tvg-name="环球奇观" tvg-logo="https://myepg.org/Logo/环球奇观.png" group-title="所有频道",环球奇观
-http://192.168.50.150:8686/rtsp/115.233.41.137/PLTV/88888913/224/3221229483/152252603.smil
 #EXTINF:-1 tvg-chno="020" tvg-id="凤凰中文" tvg-name="凤凰中文" tvg-logo="https://myepg.org/Logo/凤凰中文.png" group-title="所有频道",凤凰中文
 http://192.168.50.150:8686/rtsp/115.233.41.137/PLTV/88888913/224/3221229422/110077577.smil
 #EXTINF:-1 tvg-chno="021" tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://myepg.org/Logo/凤凰资讯.png" group-title="所有频道",凤凰资讯
@@ -177,6 +175,8 @@ http://192.168.50.150:8686/rtp/233.50.200.125:5140?fcc=115.233.41.137:8027
 http://192.168.50.150:8686/rtsp/115.233.41.137/PLTV/88888913/224/3221229491/148775761.smil
 #EXTINF:-1 tvg-chno="096" tvg-id="足球频道" tvg-name="足球频道" tvg-logo="https://myepg.org/Logo/足球频道.png" group-title="所有频道",足球频道
 http://192.168.50.150:8686/rtsp/115.233.41.137/PLTV/88888913/224/3221229500/152252632.smil
+#EXTINF:-1 tvg-chno="019" tvg-id="环球奇观" tvg-name="环球奇观" tvg-logo="https://myepg.org/Logo/环球奇观.png" group-title="所有频道",环球奇观
+http://192.168.50.150:8686/rtsp/115.233.41.137/PLTV/88888913/224/3221229483/152252603.smil
 #EXTINF:-1 tvg-chno="097" tvg-id="导视" tvg-name="导视" tvg-logo="https://myepg.org/Logo/导视.png" group-title="所有频道",导视
 http://192.168.50.150:8686/rtsp/115.233.41.137/PLTV/88888913/224/3221228038/10000100000000060000000001122729_0.smil
 
